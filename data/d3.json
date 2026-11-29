@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-28T09:11-05:00",
+"updated": "2026-11-29T09:12-05:00",
 "division": "D3",
 "schools": [
 "Hope",
@@ -333,6 +333,32 @@
 "date": "2026-11-24",
 "att": 262,
 "site": "Williams Center, Whitewater, WI"
+},
+{
+"team": "Calvin",
+"season": "2026-27",
+"id": "9264",
+"opp": "Howard Payne University",
+"where": "home",
+"result": "L",
+"us": 101,
+"them": 108,
+"date": "2026-11-28",
+"att": 567,
+"site": "Van Noord Arena, Grand Rapids, MI"
+},
+{
+"team": "Illinois Wesleyan",
+"season": "2026-27",
+"id": "20237",
+"opp": "Central",
+"where": "away",
+"result": "W",
+"us": 63,
+"them": 54,
+"date": "2026-11-28",
+"att": 150,
+"site": "P.H. Kuyper Gymnasium, Pella, IA"
 }
 ]
 }
