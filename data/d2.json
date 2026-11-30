@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-29T09:12-05:00",
+"updated": "2026-11-30T09:34-05:00",
 "division": "D2",
 "schools": [
 "Fort Hays State",
@@ -556,6 +556,32 @@
 "date": "2026-11-28",
 "att": 1598,
 "site": "Wachs Arena, Aberdeen, SD"
+},
+{
+"team": "Missouri Western",
+"season": "2026-27",
+"id": "9706",
+"opp": "Northeastern State",
+"where": "away",
+"result": "W",
+"us": 92,
+"them": 86,
+"date": "2026-11-29",
+"att": 597,
+"site": "NSU Event Center, Tahlequah, OK"
+},
+{
+"team": "Northern State",
+"season": "2026-27",
+"id": "14814",
+"opp": "Augustana University",
+"where": "away",
+"result": "L",
+"us": 66,
+"them": 88,
+"date": "2026-11-29",
+"att": 1002,
+"site": "Elmen Center, Sioux Falls, SD"
 }
 ]
 }
