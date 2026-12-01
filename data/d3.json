@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-30T09:35-05:00",
+"updated": "2026-12-01T10:21-05:00",
 "division": "D3",
 "schools": [
 "Hope",
@@ -359,6 +359,19 @@
 "date": "2026-11-28",
 "att": 150,
 "site": "P.H. Kuyper Gymnasium, Pella, IA"
+},
+{
+"team": "Calvin",
+"season": "2026-27",
+"id": "9265",
+"opp": "Hardin-Simmons University",
+"where": "home",
+"result": "W",
+"us": 91,
+"them": 71,
+"date": "2026-11-30",
+"att": 304,
+"site": "Van Noord Arena, Grand Rapids, MI"
 }
 ]
 }

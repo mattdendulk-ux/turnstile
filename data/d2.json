@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-30T09:34-05:00",
+"updated": "2026-12-01T10:21-05:00",
 "division": "D2",
 "schools": [
 "Fort Hays State",
@@ -582,6 +582,32 @@
 "date": "2026-11-29",
 "att": 1002,
 "site": "Elmen Center, Sioux Falls, SD"
+},
+{
+"team": "Drury",
+"season": "2026-27",
+"id": "11953",
+"opp": "William Jewell",
+"where": "away",
+"result": "L",
+"us": 71,
+"them": 92,
+"date": "2026-11-30",
+"att": 876,
+"site": "Mabee Center , Liberty, MO"
+},
+{
+"team": "Pittsburg State",
+"season": "2026-27",
+"id": "15399",
+"opp": "Central Oklahoma",
+"where": "away",
+"result": "W",
+"us": 77,
+"them": 67,
+"date": "2026-11-30",
+"att": 581,
+"site": "Hamilton Field House, Edmond, OK"
 }
 ]
 }
