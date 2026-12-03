@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-02T10:23-05:00",
+"updated": "2026-12-03T10:38-05:00",
 "division": "D3",
 "schools": [
 "Hope",
@@ -372,6 +372,32 @@
 "date": "2026-11-30",
 "att": 304,
 "site": "Van Noord Arena, Grand Rapids, MI"
+},
+{
+"team": "Illinois Wesleyan",
+"season": "2026-27",
+"id": "20238",
+"opp": "Elmhurst",
+"where": "away",
+"result": "L",
+"us": 52,
+"them": 68,
+"date": "2026-12-02",
+"att": 458,
+"site": "R.A. Faganel Hall, Elmhurst, IL"
+},
+{
+"team": "Mount Union",
+"season": "2026-27",
+"id": "12270",
+"opp": "Baldwin Wallace",
+"where": "away",
+"result": "W",
+"us": 69,
+"them": 66,
+"date": "2026-12-02",
+"att": 250,
+"site": "Ursprung Gymnasium, Berea, OH"
 }
 ]
 }

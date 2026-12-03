@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-02T10:23-05:00",
+"updated": "2026-12-03T10:38-05:00",
 "division": "D2",
 "schools": [
 "Fort Hays State",
@@ -608,6 +608,19 @@
 "date": "2026-11-30",
 "att": 581,
 "site": "Hamilton Field House, Edmond, OK"
+},
+{
+"team": "Drury",
+"season": "2026-27",
+"id": "11954",
+"opp": "Rockhurst",
+"where": "home",
+"result": "L",
+"us": 68,
+"them": 82,
+"date": "2026-12-02",
+"att": 854,
+"site": "O'Reilly Family Event Center, Springfield, MO"
 }
 ]
 }
