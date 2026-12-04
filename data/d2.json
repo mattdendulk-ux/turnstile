@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-03T10:38-05:00",
+"updated": "2026-12-04T09:28-05:00",
 "division": "D2",
 "schools": [
 "Fort Hays State",
@@ -621,6 +621,84 @@
 "date": "2026-12-02",
 "att": 854,
 "site": "O'Reilly Family Event Center, Springfield, MO"
+},
+{
+"team": "Black Hills State",
+"season": "2026-27",
+"id": "9062",
+"opp": "Western Colorado",
+"where": "home",
+"result": "W",
+"us": 80,
+"them": 69,
+"date": "2026-12-03",
+"att": 2014,
+"site": "A2 Arena, Spearfish, SD"
+},
+{
+"team": "Fort Hays State",
+"season": "2026-27",
+"id": "14236",
+"opp": "Arkansas-Fort Smith",
+"where": "home",
+"result": "W",
+"us": 69,
+"them": 68,
+"date": "2026-12-03",
+"att": 1757,
+"site": "Gross Memorial Coliseum, Hays, KS"
+},
+{
+"team": "Minnesota State",
+"season": "2026-27",
+"id": "20188",
+"opp": "Concordia-St. Paul",
+"where": "home",
+"result": "L",
+"us": 66,
+"them": 73,
+"date": "2026-12-03",
+"att": 1011,
+"site": "Bresnan Arena In Taylor Center, Mankato, MN"
+},
+{
+"team": "Missouri Western",
+"season": "2026-27",
+"id": "9707",
+"opp": "Central Missouri",
+"where": "home",
+"result": "W",
+"us": 89,
+"them": 70,
+"date": "2026-12-03",
+"att": 1287,
+"site": "MWSU Fieldhouse, Saint Joseph, MO"
+},
+{
+"team": "Northern State",
+"season": "2026-27",
+"id": "14815",
+"opp": "Minot State",
+"where": "home",
+"result": "L",
+"us": 58,
+"them": 61,
+"date": "2026-12-03",
+"att": 1667,
+"site": "Wachs Arena, Aberdeen, SD"
+},
+{
+"team": "Pittsburg State",
+"season": "2026-27",
+"id": "15400",
+"opp": "Newman",
+"where": "home",
+"result": "W",
+"us": 74,
+"them": 65,
+"date": "2026-12-03",
+"att": 703,
+"site": "John Lance Arena, Pittsburg, KS"
 }
 ]
 }
