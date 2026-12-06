@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-05T09:16-05:00",
+"updated": "2026-12-06T09:11-05:00",
 "division": "D2",
 "schools": [
 "Fort Hays State",
@@ -698,6 +698,97 @@
 "them": 65,
 "date": "2026-12-03",
 "att": 703,
+"site": "John Lance Arena, Pittsburg, KS"
+},
+{
+"team": "Black Hills State",
+"season": "2026-27",
+"id": "9063",
+"opp": "Westminster",
+"where": "home",
+"result": "W",
+"us": 81,
+"them": 64,
+"date": "2026-12-05",
+"att": 1527,
+"site": "A2 Arena, Spearfish, SD"
+},
+{
+"team": "Drury",
+"season": "2026-27",
+"id": "11955",
+"opp": "Illinois Springfield",
+"where": "home",
+"result": "L",
+"us": 67,
+"them": 77,
+"date": "2026-12-05",
+"att": 908,
+"site": "O'Reilly Family Event Center, Springfield, MO"
+},
+{
+"team": "Fort Hays State",
+"season": "2026-27",
+"id": "14237",
+"opp": "Northeastern State",
+"where": "home",
+"result": "W",
+"us": 63,
+"them": 60,
+"date": "2026-12-05",
+"att": 1887,
+"site": "Gross Memorial Coliseum, Hays, KS"
+},
+{
+"team": "Minnesota State",
+"season": "2026-27",
+"id": "20223",
+"opp": "Winona State",
+"where": "away",
+"result": "W",
+"us": 82,
+"them": 74,
+"date": "2026-12-05",
+"att": 0,
+"site": "McCown Gymnasium, Winona, MN"
+},
+{
+"team": "Missouri Western",
+"season": "2026-27",
+"id": "9708",
+"opp": "Washburn",
+"where": "home",
+"result": "L",
+"us": 74,
+"them": 76,
+"date": "2026-12-05",
+"att": 1049,
+"site": "MWSU Fieldhouse, Saint Joseph, MO"
+},
+{
+"team": "Northern State",
+"season": "2026-27",
+"id": "14816",
+"opp": "UMary",
+"where": "away",
+"result": "W",
+"us": 93,
+"them": 79,
+"date": "2026-12-05",
+"att": 317,
+"site": "Activity Center, Bismarck, ND"
+},
+{
+"team": "Pittsburg State",
+"season": "2026-27",
+"id": "15401",
+"opp": "Emporia State",
+"where": "home",
+"result": "W",
+"us": 96,
+"them": 71,
+"date": "2026-12-05",
+"att": 1214,
 "site": "John Lance Arena, Pittsburg, KS"
 }
 ]

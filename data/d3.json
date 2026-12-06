@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-05T09:16-05:00",
+"updated": "2026-12-06T09:11-05:00",
 "division": "D3",
 "schools": [
 "Hope",
@@ -398,6 +398,71 @@
 "date": "2026-12-02",
 "att": 250,
 "site": "Ursprung Gymnasium, Berea, OH"
+},
+{
+"team": "Calvin",
+"season": "2026-27",
+"id": "9266",
+"opp": "University of Wisconsin-La Crosse",
+"where": "home",
+"result": "L",
+"us": 67,
+"them": 77,
+"date": "2026-12-05",
+"att": 331,
+"site": "Van Noord Arena, Grand Rapids, MI"
+},
+{
+"team": "Hope",
+"season": "2026-27",
+"id": "18644",
+"opp": "University of Wisconsin-Platteville",
+"where": "away",
+"result": "W",
+"us": 77,
+"them": 54,
+"date": "2026-12-05",
+"att": 307,
+"site": "Bo Ryan Court, Williams Fieldhouse, Platteville, WI"
+},
+{
+"team": "Illinois Wesleyan",
+"season": "2026-27",
+"id": "20239",
+"opp": "Carroll",
+"where": "away",
+"result": "W",
+"us": 64,
+"them": 51,
+"date": "2026-12-05",
+"att": 427,
+"site": "Van Male Fieldhouse, Waukesha, WI"
+},
+{
+"team": "Mount Union",
+"season": "2026-27",
+"id": "12272",
+"opp": "Otterbein",
+"where": "away",
+"result": "W",
+"us": 73,
+"them": 70,
+"date": "2026-12-05",
+"att": 812,
+"site": "Rike Center, Westerville, OH"
+},
+{
+"team": "Trine",
+"season": "2026-27",
+"id": "8536",
+"opp": "Wisconsin-Stevens Point",
+"where": "home",
+"result": "L",
+"us": 75,
+"them": 80,
+"date": "2026-12-05",
+"att": 1107,
+"site": "MTI Center, Angola, IN"
 }
 ]
 }
