@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T09:27-05:00",
+"updated": "2026-12-09T10:02-05:00",
 "division": "D2",
 "schools": [
 "Fort Hays State",
@@ -790,6 +790,19 @@
 "date": "2026-12-05",
 "att": 1214,
 "site": "John Lance Arena, Pittsburg, KS"
+},
+{
+"team": "Black Hills State",
+"season": "2026-27",
+"id": "9060",
+"opp": "Chadron State",
+"where": "home",
+"result": "W",
+"us": 82,
+"them": 76,
+"date": "2026-12-08",
+"att": 2039,
+"site": "A2 Arena, Spearfish, SD"
 }
 ]
 }
