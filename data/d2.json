@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T10:02-05:00",
+"updated": "2026-12-10T09:59-05:00",
 "division": "D2",
 "schools": [
 "Fort Hays State",
@@ -803,6 +803,32 @@
 "date": "2026-12-08",
 "att": 2039,
 "site": "A2 Arena, Spearfish, SD"
+},
+{
+"team": "Fort Hays State",
+"season": "2026-27",
+"id": "14238",
+"opp": "Emporia State",
+"where": "away",
+"result": "L",
+"us": 75,
+"them": 77,
+"date": "2026-12-09",
+"att": 1063,
+"site": "White Auditorium, Emporia, KS"
+},
+{
+"team": "Pittsburg State",
+"season": "2026-27",
+"id": "15402",
+"opp": "Rogers State",
+"where": "away",
+"result": "W",
+"us": 88,
+"them": 77,
+"date": "2026-12-09",
+"att": 545,
+"site": "Claremore Expo Center, Claremore, OK"
 }
 ]
 }
