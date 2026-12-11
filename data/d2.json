@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T09:59-05:00",
+"updated": "2026-12-11T09:55-05:00",
 "division": "D2",
 "schools": [
 "Fort Hays State",
@@ -829,6 +829,58 @@
 "date": "2026-12-09",
 "att": 545,
 "site": "Claremore Expo Center, Claremore, OK"
+},
+{
+"team": "Black Hills State",
+"season": "2026-27",
+"id": "9059",
+"opp": "South Dakota Mines",
+"where": "away",
+"result": "L",
+"us": 74,
+"them": 81,
+"date": "2026-12-10",
+"att": 1689,
+"site": "King Center, Rapid City, SD"
+},
+{
+"team": "Minnesota State",
+"season": "2026-27",
+"id": "20224",
+"opp": "Wayne State",
+"where": "away",
+"result": "L",
+"us": 53,
+"them": 80,
+"date": "2026-12-10",
+"att": 243,
+"site": "Rice Arena, Wayne, NE"
+},
+{
+"team": "Missouri Western",
+"season": "2026-27",
+"id": "9709",
+"opp": "Manhattan Christian",
+"where": "home",
+"result": "W",
+"us": 109,
+"them": 67,
+"date": "2026-12-10",
+"att": 2145,
+"site": "MWSU Fieldhouse, Saint Joseph, MO"
+},
+{
+"team": "Northern State",
+"season": "2026-27",
+"id": "14817",
+"opp": "Minnesota Duluth",
+"where": "away",
+"result": "L",
+"us": 55,
+"them": 79,
+"date": "2026-12-10",
+"att": 598,
+"site": "Romano Gymnasium, Duluth, MN"
 }
 ]
 }
