@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11T09:55-05:00",
+"updated": "2026-12-12T09:33-05:00",
 "division": "D3",
 "schools": [
 "Hope",
@@ -463,6 +463,19 @@
 "date": "2026-12-05",
 "att": 1107,
 "site": "MTI Center, Angola, IN"
+},
+{
+"team": "Hope",
+"season": "2026-27",
+"id": "18645",
+"opp": "Whitman College",
+"where": "away",
+"result": "W",
+"us": 90,
+"them": 56,
+"date": "2026-12-11",
+"att": 100,
+"site": "Sherwood Center, Walla Walla, WA"
 }
 ]
 }
