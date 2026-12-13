@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-12T09:33-05:00",
+"updated": "2026-12-13T09:32-05:00",
 "division": "D3",
 "schools": [
 "Hope",
@@ -476,6 +476,58 @@
 "date": "2026-12-11",
 "att": 100,
 "site": "Sherwood Center, Walla Walla, WA"
+},
+{
+"team": "Hope",
+"season": "2026-27",
+"id": "18646",
+"opp": "Whitworth University",
+"where": "away",
+"result": "W",
+"us": 78,
+"them": 61,
+"date": "2026-12-12",
+"att": 0,
+"site": "Whitworth Fieldhouse, Spokane, WA"
+},
+{
+"team": "Illinois Wesleyan",
+"season": "2026-27",
+"id": "20240",
+"opp": "North Central",
+"where": "away",
+"result": "L",
+"us": 56,
+"them": 65,
+"date": "2026-12-12",
+"att": 347,
+"site": "Gregory Arena, Naperville, IL"
+},
+{
+"team": "Mount Union",
+"season": "2026-27",
+"id": "12274",
+"opp": "Muskingum",
+"where": "home",
+"result": "W",
+"us": 80,
+"them": 58,
+"date": "2026-12-12",
+"att": 1846,
+"site": "McPherson Academic and Athletic Complex, Alliance, OH"
+},
+{
+"team": "Trine",
+"season": "2026-27",
+"id": "8537",
+"opp": "Dubuque",
+"where": "neutral",
+"result": "W",
+"us": 86,
+"them": 71,
+"date": "2026-12-12",
+"att": 511,
+"site": "Quandt Fieldhouse, Stevens Point, WI"
 }
 ]
 }

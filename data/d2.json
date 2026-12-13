@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-12T09:32-05:00",
+"updated": "2026-12-13T09:32-05:00",
 "division": "D2",
 "schools": [
 "Fort Hays State",
@@ -881,6 +881,45 @@
 "date": "2026-12-10",
 "att": 598,
 "site": "Romano Gymnasium, Duluth, MN"
+},
+{
+"team": "Fort Hays State",
+"season": "2026-27",
+"id": "14239",
+"opp": "Newman",
+"where": "away",
+"result": "L",
+"us": 47,
+"them": 55,
+"date": "2026-12-12",
+"att": 300,
+"site": "Fugate Gymnasium, Wichita, KS"
+},
+{
+"team": "Minnesota State",
+"season": "2026-27",
+"id": "20225",
+"opp": "Augustana",
+"where": "away",
+"result": "W",
+"us": 75,
+"them": 71,
+"date": "2026-12-12",
+"att": 0,
+"site": "Elmen Center, Sioux Falls, SD"
+},
+{
+"team": "Northern State",
+"season": "2026-27",
+"id": "14818",
+"opp": "Bemidji State",
+"where": "away",
+"result": "W",
+"us": 73,
+"them": 57,
+"date": "2026-12-12",
+"att": 346,
+"site": "BSU Gymnasium, Bemidji, MN"
 }
 ]
 }
