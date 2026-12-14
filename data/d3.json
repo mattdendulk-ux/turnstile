@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-13T09:32-05:00",
+"updated": "2026-12-14T10:02-05:00",
 "division": "D3",
 "schools": [
 "Hope",
@@ -527,6 +527,19 @@
 "them": 71,
 "date": "2026-12-12",
 "att": 511,
+"site": "Quandt Fieldhouse, Stevens Point, WI"
+},
+{
+"team": "Trine",
+"season": "2026-27",
+"id": "8538",
+"opp": "Saint John's",
+"where": "neutral",
+"result": "L",
+"us": 79,
+"them": 80,
+"date": "2026-12-13",
+"att": 246,
 "site": "Quandt Fieldhouse, Stevens Point, WI"
 }
 ]
