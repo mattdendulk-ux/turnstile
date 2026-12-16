@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T10:02-05:00",
+"updated": "2026-12-16T01:32-05:00",
 "division": "D3",
 "schools": [
 "Hope",
@@ -541,6 +541,19 @@
 "date": "2026-12-13",
 "att": 246,
 "site": "Quandt Fieldhouse, Stevens Point, WI"
+},
+{
+"team": "Illinois Wesleyan",
+"season": "2026-27",
+"id": "20241",
+"opp": "Chicago",
+"where": "away",
+"result": "L",
+"us": 50,
+"them": 82,
+"date": "2026-12-15",
+"att": 793,
+"site": "Gerald Ratner Athletics Center, Chicago, IL"
 }
 ]
 }

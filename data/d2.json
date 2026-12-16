@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T10:02-05:00",
+"updated": "2026-12-16T01:32-05:00",
 "division": "D2",
 "schools": [
 "Fort Hays State",
@@ -920,6 +920,32 @@
 "date": "2026-12-12",
 "att": 346,
 "site": "BSU Gymnasium, Bemidji, MN"
+},
+{
+"team": "Drury",
+"season": "2026-27",
+"id": "11956",
+"opp": "Ozark Christian College",
+"where": "home",
+"result": "W",
+"us": 106,
+"them": 60,
+"date": "2026-12-14",
+"att": 562,
+"site": "O'Reilly Family Event Center, Springfield, MO"
+},
+{
+"team": "Pittsburg State",
+"season": "2026-27",
+"id": "15403",
+"opp": "Randall University",
+"where": "home",
+"result": "W",
+"us": 108,
+"them": 46,
+"date": "2026-12-14",
+"att": 609,
+"site": "John Lance Arena, Pittsburg, KS"
 }
 ]
 }
