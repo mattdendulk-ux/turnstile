@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T16:42-05:00",
+"updated": "2026-12-17T13:24-05:00",
 "division": "D2",
 "schools": [
 "Fort Hays State",
@@ -946,6 +946,19 @@
 "date": "2026-12-14",
 "att": 609,
 "site": "John Lance Arena, Pittsburg, KS"
+},
+{
+"team": "Missouri Western",
+"season": "2026-27",
+"id": "9710",
+"opp": "Emporia State",
+"where": "home",
+"result": "W",
+"us": 85,
+"them": 72,
+"date": "2026-12-16",
+"att": 936,
+"site": "MWSU Fieldhouse, Saint Joseph, MO"
 }
 ]
 }
