@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T13:24-05:00",
+"updated": "2026-12-18T13:06-05:00",
 "division": "D2",
 "schools": [
 "Fort Hays State",
@@ -959,6 +959,32 @@
 "date": "2026-12-16",
 "att": 936,
 "site": "MWSU Fieldhouse, Saint Joseph, MO"
+},
+{
+"team": "Minnesota State",
+"season": "2026-27",
+"id": "20189",
+"opp": "Southwest Minnesota State",
+"where": "home",
+"result": "L",
+"us": 62,
+"them": 82,
+"date": "2026-12-17",
+"att": 864,
+"site": "Bresnan Arena In Taylor Center, Mankato, MN"
+},
+{
+"team": "Northern State",
+"season": "2026-27",
+"id": "14819",
+"opp": "MSU Moorhead",
+"where": "home",
+"result": "L",
+"us": 67,
+"them": 81,
+"date": "2026-12-17",
+"att": 1498,
+"site": "Wachs Arena, Aberdeen, SD"
 }
 ]
 }
