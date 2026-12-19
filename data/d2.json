@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T13:06-05:00",
+"updated": "2026-12-19T12:36-05:00",
 "division": "D2",
 "schools": [
 "Fort Hays State",
@@ -985,6 +985,19 @@
 "date": "2026-12-17",
 "att": 1498,
 "site": "Wachs Arena, Aberdeen, SD"
+},
+{
+"team": "Fort Hays State",
+"season": "2026-27",
+"id": "14240",
+"opp": "Central Oklahoma",
+"where": "home",
+"result": "W",
+"us": 73,
+"them": 54,
+"date": "2026-12-18",
+"att": 1605,
+"site": "Gross Memorial Coliseum, Hays, KS"
 }
 ]
 }

@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T13:06-05:00",
+"updated": "2026-12-19T12:37-05:00",
 "division": "D3",
 "schools": [
 "Hope",
@@ -554,6 +554,19 @@
 "date": "2026-12-15",
 "att": 793,
 "site": "Gerald Ratner Athletics Center, Chicago, IL"
+},
+{
+"team": "Illinois Wesleyan",
+"season": "2026-27",
+"id": "20242",
+"opp": "WashU",
+"where": "home",
+"result": "L",
+"us": 57,
+"them": 58,
+"date": "2026-12-18",
+"att": 892,
+"site": "Shirk Center, Bloomington, IL"
 }
 ]
 }
