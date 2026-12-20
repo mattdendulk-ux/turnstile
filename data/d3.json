@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19T12:37-05:00",
+"updated": "2026-12-20T12:43-05:00",
 "division": "D3",
 "schools": [
 "Hope",
@@ -567,6 +567,32 @@
 "date": "2026-12-18",
 "att": 892,
 "site": "Shirk Center, Bloomington, IL"
+},
+{
+"team": "Calvin",
+"season": "2026-27",
+"id": "9267",
+"opp": "Ohio Wesleyan University",
+"where": "home",
+"result": "L",
+"us": 54,
+"them": 63,
+"date": "2026-12-19",
+"att": 632,
+"site": "Van Noord Arena, Grand Rapids, MI"
+},
+{
+"team": "Hope",
+"season": "2026-27",
+"id": "18647",
+"opp": "Rose-Hulman",
+"where": "away",
+"result": "W",
+"us": 68,
+"them": 61,
+"date": "2026-12-19",
+"att": 224,
+"site": "Hulbert Arena, Terre Haute, IN"
 }
 ]
 }
