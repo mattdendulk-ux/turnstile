@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T12:43-05:00",
+"updated": "2026-12-21T16:40-05:00",
 "division": "D3",
 "schools": [
 "Hope",
@@ -593,6 +593,19 @@
 "date": "2026-12-19",
 "att": 224,
 "site": "Hulbert Arena, Terre Haute, IN"
+},
+{
+"team": "Mount Union",
+"season": "2026-27",
+"id": "12275",
+"opp": "Belhaven (Miss.)",
+"where": "neutral",
+"result": "L",
+"us": 82,
+"them": 84,
+"date": "2026-12-20",
+"att": 103,
+"site": "S. Douglas Fleet Gymnasium, Hampden-Sydney, VA"
 }
 ]
 }

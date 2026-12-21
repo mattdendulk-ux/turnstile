@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T12:43-05:00",
+"updated": "2026-12-21T16:40-05:00",
 "division": "D2",
 "schools": [
 "Fort Hays State",
@@ -1037,6 +1037,45 @@
 "date": "2026-12-19",
 "att": 1715,
 "site": "John Lance Arena, Pittsburg, KS"
+},
+{
+"team": "Drury",
+"season": "2026-27",
+"id": "11957",
+"opp": "Arkansas Tech",
+"where": "away",
+"result": "L",
+"us": 67,
+"them": 71,
+"date": "2026-12-20",
+"att": 213,
+"site": "Tucker Coliseum, Russellville, AR"
+},
+{
+"team": "Fort Hays State",
+"season": "2026-27",
+"id": "14241",
+"opp": "Rogers State",
+"where": "home",
+"result": "L",
+"us": 65,
+"them": 68,
+"date": "2026-12-20",
+"att": 1555,
+"site": "Gross Memorial Coliseum, Hays, KS"
+},
+{
+"team": "Missouri Western",
+"season": "2026-27",
+"id": "9711",
+"opp": "Newman",
+"where": "home",
+"result": "W",
+"us": 73,
+"them": 59,
+"date": "2026-12-20",
+"att": 922,
+"site": "MWSU Fieldhouse, Saint Joseph, MO"
 }
 ]
 }
