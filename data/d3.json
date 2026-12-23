@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T14:54-05:00",
+"updated": "2026-12-23T14:35-05:00",
 "division": "D3",
 "schools": [
 "Hope",
@@ -632,6 +632,19 @@
 "date": "2026-12-21",
 "att": 0,
 "site": "The Pavilion, Las Vegas, NV"
+},
+{
+"team": "Trine",
+"season": "2026-27",
+"id": "8540",
+"opp": "Emory",
+"where": "neutral",
+"result": "W",
+"us": 106,
+"them": 104,
+"date": "2026-12-22",
+"att": 100,
+"site": "Thomas & Mack Center, Las Vegas, NV"
 }
 ]
 }
